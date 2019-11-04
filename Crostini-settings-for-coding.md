@@ -1,9 +1,6 @@
-# Crostini settings for coding
-
-## 1. Intall
-
 - 普通に設定からインストール
-    - Debian9
+    - Neovim使いたかったんで、Debian 9だとPython周りが色々面倒でUbuntu18.04使いたかった
     - LXDコンテナ入れ替えてUbuntuとかやってみたけど、パッケージの依存関係(OpenGL ES周り)が幾つか壊れててやっぱり止めた。
         - [chromeos-cookbooks Container manipulation](https://chromeos-cookbooks.firebaseapp.com/setup.html#container-manipulations)
             - https://chromeos-cookbooks.firebaseapp.com/setup.html#container-manipulations
+- ここでつまずく事はないはず。
