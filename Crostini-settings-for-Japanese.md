@@ -3,7 +3,7 @@
 - 普通に設定からインストール
     - Neovim使いたかったんで、Debian 9だとPython周りが色々面倒でUbuntu18.04使いたかった
     - 下のを参考にLXDコンテナ入れ替えてUbuntuとかやってみたけど、パッケージの依存関係(OpenGL ES周り)が幾つか壊れててやっぱり止めた。
-        - [chromeos-cookbooks Container manipulation](https://chromeos-cookbooks.firebaseapp.com/setup.html#container-manipulations)
+        - chromeos-cookbooks: [Container manipulation](https://chromeos-cookbooks.firebaseapp.com/setup.html#container-manipulations)
             - https://chromeos-cookbooks.firebaseapp.com/setup.html#container-manipulations
 - ここでつまずく事はないはず。
 - 念の為更新
@@ -128,4 +128,8 @@ $ echo '/usr/bin/fcitx-autostart' >> ~/.sommelierrc
         - `:1`: LOW_DENSITY
             - 多分軽いけど、スケールが合わなくなるので`--scale=0.5`で辻褄合わせる
         - この辺読むともう少し細かく設定できる？
-        - Electron使ってるアプリなんかは、LOW_DENSITY使うとまともな動作になる
+            - reddit: [Adjusting Display Scaling Per Application](https://www.reddit.com/r/Crostini/wiki/howto/adjust-display-scaling)
+                - https://www.reddit.com/r/Crostini/wiki/howto/adjust-display-scaling
+            - chromum: [sommelier](https://chromium.googlesource.com/chromiumos/platform2/+/master/vm_tools/sommelier/)
+                - https://chromium.googlesource.com/chromiumos/platform2/+/master/vm_tools/sommelier/
+        - Electron使ってるアプリなんかはLOW_DENSITY使うと、それなりに使えるレスポンスになる
