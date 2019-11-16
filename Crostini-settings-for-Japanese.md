@@ -117,7 +117,7 @@ $ echo '/usr/bin/fcitx-autostart' >> ~/.sommelierrc
      GenericName[zh_TW]=終端機程式
     -Exec=xfce4-terminal
     +#Exec=xfce4-terminal
-    +Exec=sommelier -X --scale=0.5 --accelerators="Super_L,<Alt>Bracketright,<Alt>Bracketleft,<Alt>Equal" /bin/sh -c "DISPLAY=:1 xfce4-terminal"
+    +Exec=sommelier -X --scale=0.8 --accelerators="Super_L,<Alt>Bracketright,<Alt>Bracketleft,<Alt>Equal" /bin/sh -c "DISPLAY=:1 xfce4-terminal"
      Icon=utilities-terminal
      Terminal=false
      Type=Application
@@ -132,4 +132,5 @@ $ echo '/usr/bin/fcitx-autostart' >> ~/.sommelierrc
                 - https://www.reddit.com/r/Crostini/wiki/howto/adjust-display-scaling
             - chromum: [sommelier](https://chromium.googlesource.com/chromiumos/platform2/+/master/vm_tools/sommelier/)
                 - https://chromium.googlesource.com/chromiumos/platform2/+/master/vm_tools/sommelier/
-        - Electron使ってるアプリなんかはLOW_DENSITY使うと、それなりに使えるレスポンスになる
+        - ~~Electron使ってるアプリなんかはLOW_DENSITY使うと、それなりに使えるレスポンスになる~~
+            - なんかChrome78になって通常の`DISPLAYのほうが軽くなった気がする。
